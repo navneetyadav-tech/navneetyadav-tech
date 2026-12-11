@@ -6,3 +6,4 @@ Live Deployment:
 
 Live Deployment:
 [SENTINEX](https://sentinex-predictive-maintenance.vercel.app/)  Real Time Hardware Monitoring Dashboard (AIML).
+
